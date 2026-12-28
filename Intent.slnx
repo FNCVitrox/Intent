@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Intent.CLI/Intent.CLI.csproj" />
+  <Project Path="Intent.Core/Intent.Core.csproj" />
 </Solution>
